@@ -1,0 +1,23 @@
+/* The outer React root stays transparent to layout. */
+#root {
+  display: contents;
+}
+
+/* The page wrapper establishes a block-formatting context (flow-root) rather
+   than `display: contents`. The template's full-bleed hero uses
+   `margin-top: -8rem` to slide under the floating header; without a BFC here
+   that negative margin escapes and drags <body> up 80px, pushing the fixed
+   header above the viewport. flow-root contains the margin while staying
+   visually transparent (no box, background, or padding of its own). */
+.hawih-page-root {
+  display: flow-root;
+}
+
+/* Suppress the full-screen preloader on client-side navigations (it plays
+   once on the initial load, then stays hidden as the user moves around). */
+.hawih-nav #loader,
+.hawih-nav .loader,
+.hawih-nav .preloader,
+.hawih-nav .mxd-preloader {
+  display: none !important;
+}
