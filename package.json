@@ -1,24 +1,20 @@
 {
-  "name": "hawih-react",
+  "name": "prootech-agency-website",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "module",
-  "description": "Hawih creative agency website — React (Vite + React Router) port of the original static site.",
+  "description": "Prootech Agency bilingual digital product and creative technology website.",
   "scripts": {
-    "convert": "node scripts/convert.mjs",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.8",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^6.26.2"
   },
-  "devDependencies": {
-    "@vitejs/plugin-react": "^4.3.1",
-    "cheerio": "^1.0.0",
-    "playwright": "^1.61.1",
-    "vite": "^5.4.8"
-  }
+  "devDependencies": {}
 }
