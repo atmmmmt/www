@@ -1,0 +1,4 @@
+import { SERVICES } from '../data/services.js';
+import { copy,Meta } from '../site.js';
+import { PageHero,CTA,ServiceIcon } from '../components.jsx';
+export default function Services({lang}){const t=copy[lang],points=lang==='ar'?['الاستراتيجية والتخطيط','التصميم وتجربة المستخدم','التنفيذ والتطوير','الإطلاق والتحسين']:['Strategy and planning','Design and UX','Engineering and delivery','Launch and improvement'];return <><Meta title={t.nav[1]} desc={t.servicesLead} lang={lang}/><PageHero label={t.services} title={t.servicesHero} lead={t.servicesLead}/><section className="section service-list">{SERVICES.map((s,i)=><article key={s.id}><small>0{i+1}</small><div><ServiceIcon type={s.id}/><h2>{s[lang]}</h2><p>{s[lang+'d']}</p></div><ul>{points.map(x=><li key={x}>✓ {x}</li>)}</ul></article>)}</section><CTA lang={lang}/></>}

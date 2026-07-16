@@ -1,0 +1,8 @@
+<svg width="520" height="116" viewBox="0 0 520 116" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g fill="white">
+    <path d="M8 12h100v25H72v67H44V37H8V12Z"/>
+    <path d="M90 12h67c28 0 45 14 45 37 0 24-18 39-47 39h-24v16h-28V62h52c12 0 19-5 19-13 0-7-7-12-19-12H90V12Z"/>
+  </g>
+  <text x="219" y="65" fill="white" font-family="Space Grotesk,Arial,sans-serif" font-size="50" font-weight="700" letter-spacing="-2">PROOTECH</text>
+  <text x="222" y="92" fill="#8C61FF" font-family="Space Grotesk,Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="7">AGENCY</text>
+</svg>
